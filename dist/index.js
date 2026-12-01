@@ -139,7 +139,7 @@ exports.InvokeStoreBase = InvokeStoreBase;
 
 /***/ }),
 
-/***/ 104:
+/***/ 4645:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
 var __webpack_unused_export__;
@@ -214,7 +214,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.1178.0";
+var version = "3.1180.0";
 var packageInfo = {
 	version: version};
 
@@ -1011,6 +1011,7 @@ const _GTS = "GetTemplateSummary";
 const _GTSI = "GetTemplateSummaryInput";
 const _GTSO = "GetTemplateSummaryOutput";
 const _H = "Hooks";
+const _HC = "HookCategory";
 const _HET = "HookExecutionTarget";
 const _HFM = "HookFailureMode";
 const _HIC = "HookInvocationCount";
@@ -2259,8 +2260,8 @@ var GetTemplateSummaryOutput$ = [3, n0, _GTSO,
 ];
 var HookResultSummary$ = [3, n0, _HRS,
     0,
-    [_HRI, _IP, _FM, _TN, _TVI, _TCVI, _S, _HSR, _IAn, _TT, _TI, _TA, _HET],
-    [0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0]
+    [_HRI, _IP, _FM, _TN, _TVI, _TCVI, _S, _HSR, _IAn, _TT, _TI, _TA, _HET, _HC],
+    [0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0]
 ];
 var HookTarget$ = [3, n0, _HT,
     0,
@@ -2309,8 +2310,8 @@ var ListGeneratedTemplatesOutput$ = [3, n0, _LGTO,
 ];
 var ListHookResultsInput$ = [3, n0, _LHRI,
     0,
-    [_TT, _TI, _TA, _S, _NT],
-    [0, 0, 0, 0, 0]
+    [_TT, _TI, _TA, _S, _NT, _HC],
+    [0, 0, 0, 0, 0, 0]
 ];
 var ListHookResultsOutput$ = [3, n0, _LHRO,
     0,
@@ -5067,6 +5068,7 @@ const Capability = {
 };
 const Category = {
     ACTIVATED: "ACTIVATED",
+    AWS_MANAGED: "AWS_MANAGED",
     AWS_TYPES: "AWS_TYPES",
     REGISTERED: "REGISTERED",
     THIRD_PARTY: "THIRD_PARTY",
@@ -5472,6 +5474,10 @@ const TemplateStage = {
     Original: "Original",
     Processed: "Processed",
 };
+const HookCategory = {
+    CUSTOM: "CUSTOM",
+    MANAGED: "MANAGED",
+};
 const ListHookResultsTargetType = {
     CHANGE_SET: "CHANGE_SET",
     CLOUD_CONTROL: "CLOUD_CONTROL",
@@ -5800,6 +5806,7 @@ __webpack_unused_export__ = GetTemplateSummaryCommand;
 __webpack_unused_export__ = GetTemplateSummaryInput$;
 __webpack_unused_export__ = GetTemplateSummaryOutput$;
 __webpack_unused_export__ = HandlerErrorCode;
+__webpack_unused_export__ = HookCategory;
 __webpack_unused_export__ = HookFailureMode;
 __webpack_unused_export__ = HookInvocationPoint;
 __webpack_unused_export__ = HookResultNotFoundException;
@@ -61614,8 +61621,8 @@ function getIDToken(aud) {
  */
 
 //# sourceMappingURL=core.js.map
-// EXTERNAL MODULE: ./node_modules/.pnpm/@aws-sdk+client-cloudformation@3.1179.0/node_modules/@aws-sdk/client-cloudformation/dist-cjs/index.js
-var dist_cjs = __nccwpck_require__(104);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@aws-sdk+client-cloudformation@3.1181.0/node_modules/@aws-sdk/client-cloudformation/dist-cjs/index.js
+var dist_cjs = __nccwpck_require__(4645);
 ;// CONCATENATED MODULE: ./dist/main.js
 
 
