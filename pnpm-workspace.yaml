@@ -10,7 +10,7 @@ enablePrePostScripts: false
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.28.0
+  - pnpm@12.29.0
   - node@26.15.0
   - '@aws-sdk/client-cloudformation@3.1181.0'
 
