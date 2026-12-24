@@ -152,27 +152,27 @@ __webpack_unused_export__ = InvokeStoreBase;
 
 /***/ },
 
-/***/ 2902
+/***/ 2722
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(6946);
-const { getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin, createPaginator } = __nccwpck_require__(6381);
-const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createWaiter, checkExceptions, WaiterState, createAggregatedClient } = __nccwpck_require__(6893);
-const { Command: $Command } = __nccwpck_require__(6893);
+const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(2137);
+const { getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin, createPaginator } = __nccwpck_require__(9362);
+const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createWaiter, checkExceptions, WaiterState, createAggregatedClient } = __nccwpck_require__(4466);
+const { Command: $Command } = __nccwpck_require__(4466);
 __webpack_unused_export__ = $Command;
 __webpack_unused_export__ = Client;
-const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(1952);
-const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(2352);
-const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(3795);
-const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(28);
-const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(5905);
-const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(2669);
-const { defaultProvider } = __nccwpck_require__(9936);
-const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(2923);
+const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(7419);
+const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(1637);
+const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(2062);
+const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(9785);
+const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(3562);
+const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(6732);
+const { defaultProvider } = __nccwpck_require__(3031);
+const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(4446);
 const { streamCollector, NodeHttpHandler } = __nccwpck_require__(4329);
-const { AwsQueryProtocol } = __nccwpck_require__(3070);
-const { Sha256 } = __nccwpck_require__(7633);
+const { AwsQueryProtocol } = __nccwpck_require__(6991);
+const { Sha256 } = __nccwpck_require__(3574);
 
 const defaultCloudFormationHttpAuthSchemeParametersProvider = async (config, context, input) => {
     return {
@@ -227,7 +227,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.1190.0";
+var version = "3.1191.0";
 var packageInfo = {
 	version: version};
 
@@ -6338,29 +6338,91 @@ __webpack_unused_export__ = waitUntilTypeRegistrationComplete;
 
 /***/ },
 
-/***/ 6946
+/***/ 2137
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { CredentialsProviderError, loadConfig, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS } = __nccwpck_require__(1952);
-const { REGION_ENV_NAME, REGION_INI_NAME, resolveRegionConfig } = __nccwpck_require__(1952);
+const { NoOpLogger } = __nccwpck_require__(4466);
+const { CredentialsProviderError, loadConfig, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS } = __nccwpck_require__(7419);
+const { REGION_ENV_NAME, REGION_INI_NAME, resolveRegionConfig } = __nccwpck_require__(7419);
 __webpack_unused_export__ = NODE_REGION_CONFIG_FILE_OPTIONS;
 __webpack_unused_export__ = NODE_REGION_CONFIG_OPTIONS;
 __webpack_unused_export__ = REGION_ENV_NAME;
 __webpack_unused_export__ = REGION_INI_NAME;
 __webpack_unused_export__ = resolveRegionConfig;
-const { HttpRequest, parseUrl } = __nccwpck_require__(3795);
-const { NoOpLogger } = __nccwpck_require__(6893);
+const { HttpRequest, parseUrl } = __nccwpck_require__(2062);
 const { InvokeStore } = __nccwpck_require__(9753);
-const { normalizeProvider } = __nccwpck_require__(6381);
-const { RETRY_MODES } = __nccwpck_require__(28);
+const { normalizeProvider } = __nccwpck_require__(9362);
+const { RETRY_MODES } = __nccwpck_require__(9785);
 const { platform, release } = __nccwpck_require__(8161);
 const { versions, env } = __nccwpck_require__(1708);
-const { isValidHostLabel, isIpAddress, customEndpointFunctions } = __nccwpck_require__(2352);
-const { EndpointError, resolveEndpoint } = __nccwpck_require__(2352);
+const { isValidHostLabel, isIpAddress, customEndpointFunctions } = __nccwpck_require__(1637);
+const { EndpointError, resolveEndpoint } = __nccwpck_require__(1637);
 __webpack_unused_export__ = EndpointError;
 __webpack_unused_export__ = isIpAddress;
 __webpack_unused_export__ = resolveEndpoint;
+
+const lazyLog = (value) => {
+    const materialize = () => ({ ...value });
+    return Object.defineProperties(value, {
+        toJSON: { value: materialize },
+        [Symbol.for("nodejs.util.inspect.custom")]: { value: materialize },
+    });
+};
+
+const bindLoggerMiddleware = (lazyLog) => () => (next, context) => async (args) => {
+    const { clientName, commandName, logger } = context;
+    const callLogger = logger && !(logger instanceof NoOpLogger);
+    try {
+        const response = await next(args);
+        if (callLogger) {
+            logger.info?.(lazyLog({
+                clientName,
+                commandName,
+                get input() {
+                    const input = (context.dynamoDbDocumentClientOptions?.overrideInputFilterSensitiveLog ??
+                        context.inputFilterSensitiveLog)(args.input);
+                    Object.defineProperty(this, "input", { enumerable: true, value: input });
+                    return input;
+                },
+                get output() {
+                    const { $metadata, ...output } = response.output;
+                    const filtered = (context.dynamoDbDocumentClientOptions?.overrideOutputFilterSensitiveLog ??
+                        context.outputFilterSensitiveLog)(output);
+                    Object.defineProperty(this, "output", { enumerable: true, value: filtered });
+                    return filtered;
+                },
+                metadata: response.output.$metadata,
+            }));
+        }
+        return response;
+    }
+    catch (error) {
+        if (callLogger) {
+            const { dynamoDbDocumentClientOptions = {} } = context;
+            const inputFilterSensitiveLog = dynamoDbDocumentClientOptions.overrideInputFilterSensitiveLog ?? context.inputFilterSensitiveLog;
+            logger.error?.({
+                clientName,
+                commandName,
+                input: inputFilterSensitiveLog(args.input),
+                error,
+                metadata: error.$metadata,
+            });
+        }
+        throw error;
+    }
+};
+const loggerMiddlewareOptions = {
+    name: "loggerMiddleware",
+    tags: ["LOGGER"],
+    step: "initialize",
+    override: true,
+};
+const bindGetLoggerPlugin = (loggerMiddleware) => (options) => ({
+    applyToStack: (clientStack) => {
+        clientStack.add(loggerMiddleware(), loggerMiddlewareOptions);
+    },
+});
 
 const state = {
     warningEmitted: false,
@@ -6839,53 +6901,6 @@ const hostHeaderMiddlewareOptions = {
 const getHostHeaderPlugin = (options) => ({
     applyToStack: (clientStack) => {
         clientStack.add(hostHeaderMiddleware(options), hostHeaderMiddlewareOptions);
-    },
-});
-
-const loggerMiddleware = () => (next, context) => async (args) => {
-    try {
-        const response = await next(args);
-        const { logger } = context;
-        const isNoOpLogger = logger instanceof NoOpLogger;
-        if (logger && !isNoOpLogger) {
-            const { clientName, commandName, dynamoDbDocumentClientOptions = {} } = context;
-            const { overrideInputFilterSensitiveLog, overrideOutputFilterSensitiveLog } = dynamoDbDocumentClientOptions;
-            const inputFilterSensitiveLog = overrideInputFilterSensitiveLog ?? context.inputFilterSensitiveLog;
-            const outputFilterSensitiveLog = overrideOutputFilterSensitiveLog ?? context.outputFilterSensitiveLog;
-            const { $metadata, ...outputWithoutMetadata } = response.output;
-            logger.info?.({
-                clientName,
-                commandName,
-                input: inputFilterSensitiveLog(args.input),
-                output: outputFilterSensitiveLog(outputWithoutMetadata),
-                metadata: $metadata,
-            });
-        }
-        return response;
-    }
-    catch (error) {
-        const { clientName, commandName, logger, dynamoDbDocumentClientOptions = {} } = context;
-        const { overrideInputFilterSensitiveLog } = dynamoDbDocumentClientOptions;
-        const inputFilterSensitiveLog = overrideInputFilterSensitiveLog ?? context.inputFilterSensitiveLog;
-        logger?.error?.({
-            clientName,
-            commandName,
-            input: inputFilterSensitiveLog(args.input),
-            error,
-            metadata: error.$metadata,
-        });
-        throw error;
-    }
-};
-const loggerMiddlewareOptions = {
-    name: "loggerMiddleware",
-    tags: ["LOGGER"],
-    step: "initialize",
-    override: true,
-};
-const getLoggerPlugin = (options) => ({
-    applyToStack: (clientStack) => {
-        clientStack.add(loggerMiddleware(), loggerMiddlewareOptions);
     },
 });
 
@@ -7683,6 +7698,9 @@ const resolveAwsRegionExtensionConfiguration = (awsRegionExtensionConfiguration)
     };
 };
 
+const loggerMiddleware = bindLoggerMiddleware(lazyLog);
+const getLoggerPlugin = bindGetLoggerPlugin(loggerMiddleware);
+
 __webpack_unused_export__ = DEFAULT_UA_APP_ID;
 exports.NODE_APP_ID_CONFIG_OPTIONS = NODE_APP_ID_CONFIG_OPTIONS;
 __webpack_unused_export__ = UA_APP_ID_ENV_NAME;
@@ -7737,15 +7755,15 @@ __webpack_unused_export__ = userAgentMiddleware;
 
 /***/ },
 
-/***/ 2669
+/***/ 6732
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { ProviderError, booleanSelector, SelectorType, loadConfig } = __nccwpck_require__(1952);
-const { setCredentialFeature } = __nccwpck_require__(6946);
-const { normalizeProvider, memoizeIdentityProvider, isIdentityExpired, doesIdentityRequireRefresh } = __nccwpck_require__(6381);
+const { ProviderError, booleanSelector, SelectorType, loadConfig } = __nccwpck_require__(7419);
+const { setCredentialFeature } = __nccwpck_require__(2137);
+const { normalizeProvider, memoizeIdentityProvider, isIdentityExpired, doesIdentityRequireRefresh } = __nccwpck_require__(9362);
 const { SignatureV4 } = __nccwpck_require__(994);
-const { HttpResponse, HttpRequest } = __nccwpck_require__(3795);
+const { HttpResponse, HttpRequest } = __nccwpck_require__(2062);
 const { SMITHY_CONTEXT_KEY } = __nccwpck_require__(2103);
 
 const getDateHeader = (response) => HttpResponse.isInstance(response) ? (response.headers?.date ?? response.headers?.Date) : undefined;
@@ -8147,15 +8165,15 @@ __webpack_unused_export__ = validateSigningProperties;
 
 /***/ },
 
-/***/ 3070
+/***/ 6991
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { SmithyRpcV2CborProtocol, loadSmithyRpcV2CborErrorCode } = __nccwpck_require__(2834);
-const { TypeRegistry, NormalizedSchema, deref } = __nccwpck_require__(5905);
-const { decorateServiceException, getValueFromTextNode } = __nccwpck_require__(6893);
-const { RpcProtocol, JsonCodec2, loadJsonRpcErrorCode, HttpBindingProtocol, HttpInterceptingShapeSerializer, HttpInterceptingShapeDeserializer, loadRestJsonErrorCode, SmithyRpcV2JsonProtocol, loadSmithyRpcV2JsonErrorCode, FromStringShapeDeserializer, determineTimestampFormat, extendedEncodeURIComponent, collectBody } = __nccwpck_require__(3795);
-const { JsonCodec, JsonShapeDeserializer, JsonShapeDeserializer2, JsonShapeSerializer, JsonShapeSerializer2, parseJsonBody, parseJsonErrorBody } = __nccwpck_require__(3795);
+const { SmithyRpcV2CborProtocol, loadSmithyRpcV2CborErrorCode } = __nccwpck_require__(7621);
+const { TypeRegistry, NormalizedSchema, deref } = __nccwpck_require__(3562);
+const { decorateServiceException, getValueFromTextNode } = __nccwpck_require__(4466);
+const { RpcProtocol, JsonCodec2, loadJsonRpcErrorCode, HttpBindingProtocol, HttpInterceptingShapeSerializer, HttpInterceptingShapeDeserializer, loadRestJsonErrorCode, SmithyRpcV2JsonProtocol, loadSmithyRpcV2JsonErrorCode, FromStringShapeDeserializer, determineTimestampFormat, extendedEncodeURIComponent, collectBody } = __nccwpck_require__(2062);
+const { JsonCodec, JsonShapeDeserializer, JsonShapeDeserializer2, JsonShapeSerializer, JsonShapeSerializer2, parseJsonBody, parseJsonErrorBody } = __nccwpck_require__(2062);
 __webpack_unused_export__ = JsonCodec;
 __webpack_unused_export__ = JsonCodec2;
 __webpack_unused_export__ = JsonShapeDeserializer;
@@ -8167,7 +8185,7 @@ __webpack_unused_export__ = loadRestJsonErrorCode;
 __webpack_unused_export__ = parseJsonBody;
 __webpack_unused_export__ = parseJsonErrorBody;
 const { parseXML, XmlNode, XmlText } = __nccwpck_require__(4504);
-const { toUtf8, toBase64, generateIdempotencyToken, NumericValue, dateToUtcString, fromBase64, expectUnion } = __nccwpck_require__(2923);
+const { toUtf8, toBase64, generateIdempotencyToken, NumericValue, dateToUtcString, fromBase64, expectUnion } = __nccwpck_require__(4446);
 
 class ProtocolLib {
     queryCompat;
@@ -9659,12 +9677,12 @@ __webpack_unused_export__ = parseXmlErrorBody;
 
 /***/ },
 
-/***/ 7508
+/***/ 6358
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { setCredentialFeature } = __nccwpck_require__(6946);
-const { CredentialsProviderError } = __nccwpck_require__(1952);
+const { setCredentialFeature } = __nccwpck_require__(2137);
+const { CredentialsProviderError } = __nccwpck_require__(7419);
 
 const ENV_KEY = "AWS_ACCESS_KEY_ID";
 const ENV_SECRET = "AWS_SECRET_ACCESS_KEY";
@@ -9706,15 +9724,15 @@ exports.fromEnv = fromEnv;
 
 /***/ },
 
-/***/ 2580
+/***/ 8319
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
-const { setCredentialFeature, createCredentialRefreshProvider } = __nccwpck_require__(6946);
-const { CredentialsProviderError } = __nccwpck_require__(1952);
+const { setCredentialFeature, createCredentialRefreshProvider } = __nccwpck_require__(2137);
+const { CredentialsProviderError } = __nccwpck_require__(7419);
 const { NodeHttpHandler } = __nccwpck_require__(4329);
 const fs = __nccwpck_require__(1455);
-const { HttpRequest } = __nccwpck_require__(3795);
-const { sdkStreamMixin, parseRfc3339DateTime } = __nccwpck_require__(2923);
+const { HttpRequest } = __nccwpck_require__(2062);
+const { sdkStreamMixin, parseRfc3339DateTime } = __nccwpck_require__(4446);
 
 const ECS_CONTAINER_HOST = "169.254.170.2";
 const EKS_CONTAINER_HOST_IPv4 = "169.254.170.23";
@@ -9896,17 +9914,17 @@ exports.fromHttp = fromHttp;
 
 /***/ },
 
-/***/ 6221
+/***/ 3376
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
-const { setCredentialFeature, markUnrecoverableStsError, createCredentialRefreshProvider } = __nccwpck_require__(6946);
-const { memoizeIdentityProvider, isIdentityExpired, doesIdentityRequireRefresh } = __nccwpck_require__(6381);
-const { CredentialsProviderError, chain, getProfileName, parseKnownFiles } = __nccwpck_require__(1952);
+const { setCredentialFeature, markUnrecoverableStsError, createCredentialRefreshProvider } = __nccwpck_require__(2137);
+const { memoizeIdentityProvider, isIdentityExpired, doesIdentityRequireRefresh } = __nccwpck_require__(9362);
+const { CredentialsProviderError, chain, getProfileName, parseKnownFiles } = __nccwpck_require__(7419);
 
 const resolveCredentialSource = (credentialSource, profileName, logger) => {
     const sourceProvidersMap = {
         EcsContainer: async (options) => {
-            const { fromHttp } = __nccwpck_require__(2580);
+            const { fromHttp } = __nccwpck_require__(8319);
             const { fromContainerMetadata } = __nccwpck_require__(4912);
             logger?.debug("@aws-sdk/credential-provider-ini - credential_source is EcsContainer");
             return async () => chain(fromHttp(options ?? {}), fromContainerMetadata(options))().then(setNamedProvider);
@@ -9918,7 +9936,7 @@ const resolveCredentialSource = (credentialSource, profileName, logger) => {
         },
         Environment: async (options) => {
             logger?.debug("@aws-sdk/credential-provider-ini - credential_source is Environment");
-            const { fromEnv } = __nccwpck_require__(7508);
+            const { fromEnv } = __nccwpck_require__(6358);
             return async () => fromEnv(options)().then(setNamedProvider);
         },
     };
@@ -9960,7 +9978,7 @@ const resolveAssumeRoleCredentials = async (profileName, profiles, options, call
     const profileData = profiles[profileName];
     const { source_profile, region } = profileData;
     if (!options.roleAssumer) {
-        const { getDefaultRoleAssumer } = __nccwpck_require__(4652);
+        const { getDefaultRoleAssumer } = __nccwpck_require__(2357);
         options.roleAssumer = getDefaultRoleAssumer({
             ...options.clientConfig,
             credentialProviderLogger: options.logger,
@@ -10017,7 +10035,7 @@ const isLoginProfile = (data) => {
     return Boolean(data && data.login_session);
 };
 const resolveLoginCredentials = async (profileName, options, callerClientConfig, rejectedAccessKeyId, cachedCredentialsValid) => {
-    const { fromLoginCredentials } = __nccwpck_require__(2442);
+    const { fromLoginCredentials } = __nccwpck_require__(8423);
     const properties = {
         callerClientConfig,
         rejectedAccessKeyId,
@@ -10032,7 +10050,7 @@ const resolveLoginCredentials = async (profileName, options, callerClientConfig,
 
 const isProcessProfile = (arg) => Boolean(arg) && typeof arg === "object" && typeof arg.credential_process === "string";
 const resolveProcessCredentials = async (options, profile) => {
-    const { fromProcess } = __nccwpck_require__(1380);
+    const { fromProcess } = __nccwpck_require__(8018);
     const credentials = await fromProcess({
         ...options,
         profile,
@@ -10041,7 +10059,7 @@ const resolveProcessCredentials = async (options, profile) => {
 };
 
 const resolveSsoCredentials = async (profile, profileData, options = {}, callerClientConfig, cachedCredentialsValid) => {
-    const { fromSSO } = __nccwpck_require__(61);
+    const { fromSSO } = __nccwpck_require__(2972);
     const properties = { callerClientConfig, cachedCredentialsValid };
     return fromSSO({
         profile,
@@ -10088,7 +10106,7 @@ const isWebIdentityProfile = (arg) => Boolean(arg) &&
     typeof arg.role_arn === "string" &&
     ["undefined", "string"].indexOf(typeof arg.role_session_name) > -1;
 const resolveWebIdentityCredentials = async (profile, options, callerClientConfig) => {
-    const { fromTokenFile } = __nccwpck_require__(4206);
+    const { fromTokenFile } = __nccwpck_require__(9525);
     const credentials = await fromTokenFile({
         webIdentityTokenFile: profile.web_identity_token_file,
         roleArn: profile.role_arn,
@@ -10253,12 +10271,12 @@ exports.fromIni = fromIni;
 
 /***/ },
 
-/***/ 2442
+/***/ 8423
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
-const { markUnrecoverable, getCredentialRequestOptions, createProfileKeyedRefreshProvider, setCredentialFeature } = __nccwpck_require__(6946);
-const { CredentialsProviderError, getProfileName, parseKnownFiles } = __nccwpck_require__(1952);
-const { HttpRequest } = __nccwpck_require__(3795);
+const { markUnrecoverable, getCredentialRequestOptions, createProfileKeyedRefreshProvider, setCredentialFeature } = __nccwpck_require__(2137);
+const { CredentialsProviderError, getProfileName, parseKnownFiles } = __nccwpck_require__(7419);
+const { HttpRequest } = __nccwpck_require__(2062);
 const { createHash, createPrivateKey, createPublicKey, sign } = __nccwpck_require__(7598);
 const { promises } = __nccwpck_require__(3024);
 const { homedir } = __nccwpck_require__(8161);
@@ -10317,7 +10335,7 @@ class LoginCredentialsFetcher {
         if (!rejected && freshExpiry - Date.now() > LoginCredentialsFetcher.REFRESH_THRESHOLD) {
             return this.toCredentials(freshToken.accessToken);
         }
-        const { SigninClient, CreateOAuth2TokenCommand } = __nccwpck_require__(3670);
+        const { SigninClient, CreateOAuth2TokenCommand } = __nccwpck_require__(9433);
         const { logger, userAgentAppId } = this.callerClientConfig ?? {};
         const isH2 = (requestHandler) => {
             return requestHandler?.metadata?.handlerProtocol === "h2";
@@ -10575,13 +10593,13 @@ exports.fromLoginCredentials = fromLoginCredentials;
 
 /***/ },
 
-/***/ 9936
+/***/ 3031
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { ENV_KEY, ENV_SECRET, fromEnv } = __nccwpck_require__(7508);
-const { createCredentialRefreshProvider, memoizeFactory } = __nccwpck_require__(6946);
-const { CredentialsProviderError, ENV_PROFILE } = __nccwpck_require__(1952);
+const { ENV_KEY, ENV_SECRET, fromEnv } = __nccwpck_require__(6358);
+const { createCredentialRefreshProvider, memoizeFactory } = __nccwpck_require__(2137);
+const { CredentialsProviderError, ENV_PROFILE } = __nccwpck_require__(7419);
 
 function memoizeChain(providers, treatAsExpired) {
     let selected;
@@ -10711,7 +10729,7 @@ const remoteProvider = async (init) => {
     const { ENV_CMDS_FULL_URI, ENV_CMDS_RELATIVE_URI, fromContainerMetadata, fromInstanceMetadataSource } = __nccwpck_require__(4912);
     if (process.env[ENV_CMDS_RELATIVE_URI] || process.env[ENV_CMDS_FULL_URI]) {
         init.logger?.debug("@aws-sdk/credential-provider-node - remoteProvider::fromHttp/fromContainerMetadata");
-        const { fromHttp } = __nccwpck_require__(2580);
+        const { fromHttp } = __nccwpck_require__(8319);
         const container = createCredentialRefreshProvider(fromContainerMetadata(init), { logger: init.logger });
         return memoizeChain([fromHttp(init), container], () => false);
     }
@@ -10763,22 +10781,22 @@ const defaultProvider = (init = {}) => memoizeChain([
                 throw new CredentialsProviderError("Skipping SSO provider in default chain (inputs do not include SSO fields).", { logger: init.logger });
             };
         }
-        const { fromSSO } = __nccwpck_require__(61);
+        const { fromSSO } = __nccwpck_require__(2972);
         return fromSSO(init);
     }),
     memoizeFactory(async () => {
         init.logger?.debug("@aws-sdk/credential-provider-node - defaultProvider::fromIni");
-        const { fromIni } = __nccwpck_require__(6221);
+        const { fromIni } = __nccwpck_require__(3376);
         return fromIni(init);
     }),
     memoizeFactory(async () => {
         init.logger?.debug("@aws-sdk/credential-provider-node - defaultProvider::fromProcess");
-        const { fromProcess } = __nccwpck_require__(1380);
+        const { fromProcess } = __nccwpck_require__(8018);
         return fromProcess(init);
     }),
     memoizeFactory(async () => {
         init.logger?.debug("@aws-sdk/credential-provider-node - defaultProvider::fromTokenFile");
-        const { fromTokenFile } = __nccwpck_require__(4206);
+        const { fromTokenFile } = __nccwpck_require__(9525);
         return fromTokenFile(init);
     }),
     memoizeFactory(async () => {
@@ -10802,13 +10820,13 @@ exports.defaultProvider = defaultProvider;
 
 /***/ },
 
-/***/ 1380
+/***/ 8018
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
-const { externalDataInterceptor, CredentialsProviderError, parseKnownFiles, getProfileName } = __nccwpck_require__(1952);
+const { externalDataInterceptor, CredentialsProviderError, parseKnownFiles, getProfileName } = __nccwpck_require__(7419);
 const { exec } = __nccwpck_require__(1421);
 const { promisify } = __nccwpck_require__(7975);
-const { setCredentialFeature } = __nccwpck_require__(6946);
+const { setCredentialFeature } = __nccwpck_require__(2137);
 
 const getValidatedProcessCredentials = (profileName, data, profiles) => {
     if (data.Version !== 1) {
@@ -10885,13 +10903,13 @@ exports.fromProcess = fromProcess;
 
 /***/ },
 
-/***/ 61
+/***/ 2972
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { markUnrecoverable, setCredentialFeature, createProfileKeyedRefreshProvider } = __nccwpck_require__(6946);
-const { CredentialsProviderError, getSSOTokenFromFile, getProfileName, parseKnownFiles, loadSsoSessionData } = __nccwpck_require__(1952);
-const { fromSso } = __nccwpck_require__(96);
+const { markUnrecoverable, setCredentialFeature, createProfileKeyedRefreshProvider } = __nccwpck_require__(2137);
+const { CredentialsProviderError, getSSOTokenFromFile, getProfileName, parseKnownFiles, loadSsoSessionData } = __nccwpck_require__(7419);
+const { fromSso } = __nccwpck_require__(5162);
 
 const isSsoProfile = (arg) => arg &&
     (typeof arg.sso_start_url === "string" ||
@@ -10959,7 +10977,7 @@ const resolveSSOCredentials = async ({ ssoStartUrl, ssoSession, ssoAccountId, ss
         }));
     }
     const { accessToken } = token;
-    const { SSOClient, GetRoleCredentialsCommand } = __nccwpck_require__(2262);
+    const { SSOClient, GetRoleCredentialsCommand } = __nccwpck_require__(6257);
     const sso = ssoClient ||
         new SSOClient(Object.assign({}, clientConfig ?? {}, {
             logger: clientConfig?.logger ?? callerClientConfig?.logger ?? parentClientConfig?.logger,
@@ -11120,22 +11138,22 @@ __webpack_unused_export__ = validateSsoProfile;
 
 /***/ },
 
-/***/ 2262
+/***/ 6257
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
-const { GetRoleCredentialsCommand, SSOClient } = __nccwpck_require__(4223);
+const { GetRoleCredentialsCommand, SSOClient } = __nccwpck_require__(9814);
 exports.GetRoleCredentialsCommand = GetRoleCredentialsCommand;
 exports.SSOClient = SSOClient;
 
 
 /***/ },
 
-/***/ 4206
+/***/ 9525
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { createCredentialRefreshProvider, markUnrecoverableStsError, setCredentialFeature } = __nccwpck_require__(6946);
-const { CredentialsProviderError, externalDataInterceptor } = __nccwpck_require__(1952);
+const { createCredentialRefreshProvider, markUnrecoverableStsError, setCredentialFeature } = __nccwpck_require__(2137);
+const { CredentialsProviderError, externalDataInterceptor } = __nccwpck_require__(7419);
 const { readFileSync } = __nccwpck_require__(3024);
 
 const fromWebToken = (init) => createCredentialRefreshProvider(async (awsIdentityProperties) => {
@@ -11143,7 +11161,7 @@ const fromWebToken = (init) => createCredentialRefreshProvider(async (awsIdentit
     const { roleArn, roleSessionName, webIdentityToken, providerId, policyArns, policy, durationSeconds } = init;
     let { roleAssumerWithWebIdentity } = init;
     if (!roleAssumerWithWebIdentity) {
-        const { getDefaultRoleAssumerWithWebIdentity } = __nccwpck_require__(4652);
+        const { getDefaultRoleAssumerWithWebIdentity } = __nccwpck_require__(2357);
         roleAssumerWithWebIdentity = getDefaultRoleAssumerWithWebIdentity({
             ...init.clientConfig,
             credentialProviderLogger: init.logger,
@@ -11201,26 +11219,26 @@ __webpack_unused_export__ = fromWebToken;
 
 /***/ },
 
-/***/ 3670
+/***/ 9433
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(6946);
-const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(6381);
-const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(6893);
-const { Command: $Command } = __nccwpck_require__(6893);
+const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(2137);
+const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(9362);
+const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(4466);
+const { Command: $Command } = __nccwpck_require__(4466);
 __webpack_unused_export__ = $Command;
 __webpack_unused_export__ = Client;
-const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(1952);
-const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(2352);
-const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(3795);
-const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(28);
-const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(5905);
-const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(2669);
-const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(2923);
+const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(7419);
+const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(1637);
+const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(2062);
+const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(9785);
+const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(3562);
+const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(6732);
+const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(4446);
 const { streamCollector, NodeHttpHandler } = __nccwpck_require__(4329);
-const { AwsRestJsonProtocol } = __nccwpck_require__(3070);
-const { Sha256 } = __nccwpck_require__(7633);
+const { AwsRestJsonProtocol } = __nccwpck_require__(6991);
+const { Sha256 } = __nccwpck_require__(3574);
 
 const defaultSigninHttpAuthSchemeParametersProvider = async (config, context, input) => {
     return {
@@ -11285,7 +11303,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.998.7";
+var version = "3.998.8";
 var packageInfo = {
 	version: version};
 
@@ -11813,26 +11831,26 @@ __webpack_unused_export__ = errorTypeRegistries;
 
 /***/ },
 
-/***/ 8287
+/***/ 9608
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(6946);
-const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(6381);
-const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(6893);
-const { Command: $Command } = __nccwpck_require__(6893);
+const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(2137);
+const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(9362);
+const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(4466);
+const { Command: $Command } = __nccwpck_require__(4466);
 __webpack_unused_export__ = $Command;
 __webpack_unused_export__ = Client;
-const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(1952);
-const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(2352);
-const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(3795);
-const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(28);
-const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(5905);
-const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(2669);
-const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(2923);
+const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(7419);
+const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(1637);
+const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(2062);
+const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(9785);
+const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(3562);
+const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(6732);
+const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(4446);
 const { streamCollector, NodeHttpHandler } = __nccwpck_require__(4329);
-const { AwsRestJsonProtocol } = __nccwpck_require__(3070);
-const { Sha256 } = __nccwpck_require__(7633);
+const { AwsRestJsonProtocol } = __nccwpck_require__(6991);
+const { Sha256 } = __nccwpck_require__(3574);
 
 const defaultSSOOIDCHttpAuthSchemeParametersProvider = async (config, context, input) => {
     return {
@@ -11897,7 +11915,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.998.7";
+var version = "3.998.8";
 var packageInfo = {
 	version: version};
 
@@ -12508,26 +12526,26 @@ __webpack_unused_export__ = errorTypeRegistries;
 
 /***/ },
 
-/***/ 4223
+/***/ 9814
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(6946);
-const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(6381);
-const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(6893);
-const { Command: $Command } = __nccwpck_require__(6893);
+const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin } = __nccwpck_require__(2137);
+const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(9362);
+const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(4466);
+const { Command: $Command } = __nccwpck_require__(4466);
 __webpack_unused_export__ = $Command;
 __webpack_unused_export__ = Client;
-const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(1952);
-const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(2352);
-const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(3795);
-const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(28);
-const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(5905);
-const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(2669);
-const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(2923);
+const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(7419);
+const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(1637);
+const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(2062);
+const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(9785);
+const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(3562);
+const { resolveAwsSdkSigV4Config, AwsSdkSigV4Signer, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(6732);
+const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(4446);
 const { streamCollector, NodeHttpHandler } = __nccwpck_require__(4329);
-const { AwsRestJsonProtocol } = __nccwpck_require__(3070);
-const { Sha256 } = __nccwpck_require__(7633);
+const { AwsRestJsonProtocol } = __nccwpck_require__(6991);
+const { Sha256 } = __nccwpck_require__(3574);
 
 const defaultSSOHttpAuthSchemeParametersProvider = async (config, context, input) => {
     return {
@@ -12592,7 +12610,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.998.7";
+var version = "3.998.8";
 var packageInfo = {
 	version: version};
 
@@ -12990,27 +13008,27 @@ __webpack_unused_export__ = errorTypeRegistries;
 
 /***/ },
 
-/***/ 4652
+/***/ 2357
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin, getCredentialRequestOptions, setCredentialFeature, stsRegionDefaultResolver } = __nccwpck_require__(6946);
-const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(6381);
-const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(6893);
-const { Command: $Command } = __nccwpck_require__(6893);
+const { awsEndpointFunctions, emitWarningIfUnsupportedVersion: emitWarningIfUnsupportedVersion$1, createDefaultUserAgentProvider, getDefaultSocketTimeout, NODE_APP_ID_CONFIG_OPTIONS, ncDefaultConfigProvider, getAwsRegionExtensionConfiguration, resolveAwsRegionExtensionConfiguration, resolveUserAgentConfig, resolveHostHeaderConfig, getUserAgentPlugin, getHostHeaderPlugin, getLoggerPlugin, getRecursionDetectionPlugin, getCredentialRequestOptions, setCredentialFeature, stsRegionDefaultResolver } = __nccwpck_require__(2137);
+const { NoAuthSigner, getHttpAuthSchemeEndpointRuleSetPlugin, DefaultIdentityProviderConfig, getHttpSigningPlugin } = __nccwpck_require__(9362);
+const { normalizeProvider, getSmithyContext, ServiceException, NoOpLogger, emitWarningIfUnsupportedVersion, loadConfigsForDefaultMode, getDefaultExtensionConfiguration, resolveDefaultRuntimeConfig, Client, makeBuilder, createAggregatedClient } = __nccwpck_require__(4466);
+const { Command: $Command } = __nccwpck_require__(4466);
 __webpack_unused_export__ = $Command;
 __webpack_unused_export__ = Client;
-const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(1952);
-const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveParams, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(2352);
-const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(3795);
-const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(28);
-const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(5905);
-const { resolveAwsSdkSigV4Config, resolveAwsSdkSigV4AConfig, AwsSdkSigV4Signer, AwsSdkSigV4ASigner, NODE_SIGV4A_CONFIG_OPTIONS, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(2669);
+const { resolveDefaultsModeConfig, loadConfig, NODE_USE_FIPS_ENDPOINT_CONFIG_OPTIONS, NODE_USE_DUALSTACK_ENDPOINT_CONFIG_OPTIONS, NODE_REGION_CONFIG_OPTIONS, NODE_REGION_CONFIG_FILE_OPTIONS, resolveRegionConfig } = __nccwpck_require__(7419);
+const { BinaryDecisionDiagram, EndpointCache, decideEndpoint, customEndpointFunctions, resolveParams, resolveEndpointConfig, getEndpointPlugin } = __nccwpck_require__(1637);
+const { parseUrl, getHttpHandlerExtensionConfiguration, resolveHttpHandlerRuntimeConfig, getContentLengthPlugin } = __nccwpck_require__(2062);
+const { DEFAULT_RETRY_MODE, NODE_RETRY_MODE_CONFIG_OPTIONS, NODE_MAX_ATTEMPT_CONFIG_OPTIONS, resolveRetryConfig, getRetryPlugin } = __nccwpck_require__(9785);
+const { TypeRegistry, getSchemaSerdePlugin } = __nccwpck_require__(3562);
+const { resolveAwsSdkSigV4Config, resolveAwsSdkSigV4AConfig, AwsSdkSigV4Signer, AwsSdkSigV4ASigner, NODE_SIGV4A_CONFIG_OPTIONS, NODE_AUTH_SCHEME_PREFERENCE_OPTIONS } = __nccwpck_require__(6732);
 const { SignatureV4MultiRegion } = __nccwpck_require__(7009);
-const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(2923);
+const { toUtf8, fromUtf8, toBase64, fromBase64, calculateBodyLength } = __nccwpck_require__(4446);
 const { streamCollector, NodeHttpHandler } = __nccwpck_require__(4329);
-const { AwsQueryProtocol } = __nccwpck_require__(3070);
-const { Sha256 } = __nccwpck_require__(7633);
+const { AwsQueryProtocol } = __nccwpck_require__(6991);
+const { Sha256 } = __nccwpck_require__(3574);
 
 const q = "ref";
 const a = -1, b = true, c = "isSet", d = "PartitionResult", e = "booleanEquals", f = "stringEquals", g = "getAttr", h = "us-east-1", i = "sigv4", j = "sts", k = "https://sts.{Region}.{PartitionResult#dnsSuffix}", l = { [q]: "Endpoint" }, m = { [q]: "Region" }, n = { [q]: d }, o = {}, p = [m];
@@ -13254,7 +13272,7 @@ const commonParams = {
     UseDualStack: { type: "builtInParams", name: "useDualstackEndpoint" },
 };
 
-var version = "3.998.7";
+var version = "3.998.8";
 var packageInfo = {
 	version: version};
 
@@ -13527,8 +13545,8 @@ var AssumeRoleResponse$ = [3, n0, _ARRs,
 ];
 var AssumeRoleWithWebIdentityRequest$ = [3, n0, _ARWWIR,
     0,
-    [_RA, _RSN, _WIT, _PI, _PA, _P, _DS, _MSTS],
-    [0, 0, [() => clientTokenType, 0], 0, () => policyDescriptorListType, 0, 1, 1], 3
+    [_RA, _WIT, _RSN, _PI, _PA, _P, _DS, _MSTS],
+    [0, [() => clientTokenType, 0], 0, 0, () => policyDescriptorListType, 0, 1, 1], 2
 ];
 var AssumeRoleWithWebIdentityResponse$ = [3, n0, _ARWWIRs,
     0,
@@ -14114,13 +14132,13 @@ __webpack_unused_export__ = signatureV4CrtContainer;
 
 /***/ },
 
-/***/ 96
+/***/ 5162
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { setTokenFeature } = __nccwpck_require__(6946);
-const { getBearerTokenEnvKey } = __nccwpck_require__(2669);
-const { TokenProviderError, getSSOTokenFilepath, parseKnownFiles, getProfileName, loadSsoSessionData, getSSOTokenFromFile, memoize, chain } = __nccwpck_require__(1952);
+const { setTokenFeature } = __nccwpck_require__(2137);
+const { getBearerTokenEnvKey } = __nccwpck_require__(6732);
+const { TokenProviderError, getSSOTokenFilepath, parseKnownFiles, getProfileName, loadSsoSessionData, getSSOTokenFromFile, memoize, chain } = __nccwpck_require__(7419);
 const { promises } = __nccwpck_require__(3024);
 
 const fromEnvSigningName = ({ logger, signingName } = {}) => async () => {
@@ -14141,7 +14159,7 @@ const EXPIRE_WINDOW_MS = 5 * 60 * 1000;
 const REFRESH_MESSAGE = `To refresh this SSO session run 'aws sso login' with the corresponding profile.`;
 
 const getSsoOidcClient = async (ssoRegion, init = {}, callerClientConfig) => {
-    const { SSOOIDCClient } = __nccwpck_require__(8287);
+    const { SSOOIDCClient } = __nccwpck_require__(9608);
     const coalesce = (prop) => init.clientConfig?.[prop] ?? init.parentClientConfig?.[prop] ?? callerClientConfig?.[prop];
     const ssoOidcClient = new SSOOIDCClient(Object.assign({}, init.clientConfig ?? {}, {
         region: ssoRegion ?? init.clientConfig?.region,
@@ -14152,7 +14170,7 @@ const getSsoOidcClient = async (ssoRegion, init = {}, callerClientConfig) => {
 };
 
 const getNewSsoOidcToken = async (ssoToken, ssoRegion, init = {}, callerClientConfig) => {
-    const { CreateTokenCommand } = __nccwpck_require__(8287);
+    const { CreateTokenCommand } = __nccwpck_require__(9608);
     const ssoOidcClient = await getSsoOidcClient(ssoRegion, init, callerClientConfig);
     return ssoOidcClient.send(new CreateTokenCommand({
         clientId: ssoToken.clientId,
@@ -14677,14 +14695,14 @@ exports.parseXML = parseXML;
 
 /***/ },
 
-/***/ 6381
+/***/ 9362
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { getSmithyContext, hasOwn } = __nccwpck_require__(9551);
+const { getSmithyContext, hasOwn } = __nccwpck_require__(5654);
 __webpack_unused_export__ = getSmithyContext;
-const { HttpRequest } = __nccwpck_require__(3795);
-const { requestBuilder } = __nccwpck_require__(3795);
+const { HttpRequest } = __nccwpck_require__(2062);
+const { requestBuilder } = __nccwpck_require__(2062);
 __webpack_unused_export__ = requestBuilder;
 const { HttpApiKeyAuthLocation } = __nccwpck_require__(2103);
 
@@ -15031,14 +15049,14 @@ __webpack_unused_export__ = setFeature;
 
 /***/ },
 
-/***/ 2834
+/***/ 7621
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { nv, NumericValue, calculateBodyLength, generateIdempotencyToken, fromBase64, _parseEpochTimestamp } = __nccwpck_require__(2923);
-const { hasOwn } = __nccwpck_require__(9551);
-const { HttpRequest, collectBody, SerdeContext, AbstractRpcV2Protocol } = __nccwpck_require__(3795);
-const { NormalizedSchema, TypeRegistry } = __nccwpck_require__(5905);
+const { nv, NumericValue, calculateBodyLength, generateIdempotencyToken, fromBase64, _parseEpochTimestamp } = __nccwpck_require__(4446);
+const { hasOwn } = __nccwpck_require__(5654);
+const { HttpRequest, collectBody, SerdeContext, AbstractRpcV2Protocol } = __nccwpck_require__(2062);
+const { NormalizedSchema, TypeRegistry } = __nccwpck_require__(3562);
 
 const majorUint64 = 0;
 const majorNegativeInt64 = 1;
@@ -17581,13 +17599,13 @@ __webpack_unused_export__ = tagSymbol;
 
 /***/ },
 
-/***/ 7633
+/***/ 3574
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
 const { createReadStream } = __nccwpck_require__(3024);
 const { Writable } = __nccwpck_require__(7075);
-const { toUint8Array, concatBytes } = __nccwpck_require__(2923);
+const { toUint8Array, concatBytes } = __nccwpck_require__(4446);
 const { createHash, createHmac } = __nccwpck_require__(7598);
 const zlib = __nccwpck_require__(8522);
 
@@ -18185,17 +18203,17 @@ __webpack_unused_export__ = resolveShaWebCryptoOptions;
 
 /***/ },
 
-/***/ 6893
+/***/ 4466
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { hasOwn } = __nccwpck_require__(9551);
-const { getSmithyContext, normalizeProvider } = __nccwpck_require__(9551);
+const { hasOwn } = __nccwpck_require__(5654);
+const { getSmithyContext, normalizeProvider } = __nccwpck_require__(5654);
 exports.getSmithyContext = getSmithyContext;
 exports.normalizeProvider = normalizeProvider;
 const { SMITHY_CONTEXT_KEY, AlgorithmId } = __nccwpck_require__(2103);
 __webpack_unused_export__ = AlgorithmId;
-const { NormalizedSchema } = __nccwpck_require__(5905);
+const { NormalizedSchema } = __nccwpck_require__(3562);
 
 const getAllAliases = (name, aliases) => {
     const _aliases = [];
@@ -19426,7 +19444,7 @@ __webpack_unused_export__ = withBaseException;
 
 /***/ },
 
-/***/ 1952
+/***/ 7419
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
@@ -19435,8 +19453,8 @@ const { sep, join } = __nccwpck_require__(6760);
 const { createHash } = __nccwpck_require__(7598);
 const { readFile: readFile$1 } = __nccwpck_require__(1455);
 const { IniSectionType } = __nccwpck_require__(2103);
-const { normalizeProvider } = __nccwpck_require__(6893);
-const { isValidHostLabel } = __nccwpck_require__(9551);
+const { normalizeProvider } = __nccwpck_require__(4466);
+const { isValidHostLabel } = __nccwpck_require__(5654);
 
 class ProviderError extends Error {
     name = "ProviderError";
@@ -20221,12 +20239,12 @@ exports.resolveRegionConfig = resolveRegionConfig;
 
 /***/ },
 
-/***/ 2352
+/***/ 1637
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { CONFIG_PREFIX_SEPARATOR, booleanSelector, SelectorType, loadConfig } = __nccwpck_require__(1952);
-const { toEndpointV1, getSmithyContext, normalizeProvider, isValidHostLabel, hasOwn } = __nccwpck_require__(9551);
+const { CONFIG_PREFIX_SEPARATOR, booleanSelector, SelectorType, loadConfig } = __nccwpck_require__(7419);
+const { toEndpointV1, getSmithyContext, normalizeProvider, isValidHostLabel, hasOwn } = __nccwpck_require__(5654);
 exports.isValidHostLabel = isValidHostLabel;
 __webpack_unused_export__ = toEndpointV1;
 exports.toEndpointV1 = toEndpointV1;
@@ -21113,15 +21131,15 @@ exports.resolveParams = resolveParams;
 
 /***/ },
 
-/***/ 8094
+/***/ 3235
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { Crc32 } = __nccwpck_require__(7633);
-const { hasOwn } = __nccwpck_require__(9551);
-const { toHex, fromHex, toUtf8, fromUtf8 } = __nccwpck_require__(2923);
+const { Crc32 } = __nccwpck_require__(3574);
+const { hasOwn } = __nccwpck_require__(5654);
+const { toHex, fromHex, toUtf8, fromUtf8 } = __nccwpck_require__(4446);
 const { Readable } = __nccwpck_require__(7075);
-const { TypeRegistry } = __nccwpck_require__(5905);
+const { TypeRegistry } = __nccwpck_require__(3562);
 
 class Int64 {
     bytes;
@@ -21258,9 +21276,15 @@ class HeaderMarshaller {
     parse(headers) {
         const out = {};
         let position = 0;
+        const bytes = (length) => {
+            if (position + length > headers.byteLength) {
+                throw new Error("@smithy/core/event-streams - header extends past the end of the header section");
+            }
+            return new Uint8Array(headers.buffer, headers.byteOffset + position, length);
+        };
         while (position < headers.byteLength) {
             const nameLength = headers.getUint8(position++);
-            const name = this.toUtf8(new Uint8Array(headers.buffer, headers.byteOffset + position, nameLength));
+            const name = this.toUtf8(bytes(nameLength));
             position += nameLength;
             switch (headers.getUint8(position++)) {
                 case 0:
@@ -21298,7 +21322,7 @@ class HeaderMarshaller {
                 case 5:
                     out[name] = {
                         type: LONG_TAG,
-                        value: new Int64(new Uint8Array(headers.buffer, headers.byteOffset + position, 8)),
+                        value: new Int64(bytes(8)),
                     };
                     position += 8;
                     break;
@@ -21307,7 +21331,7 @@ class HeaderMarshaller {
                     position += 2;
                     out[name] = {
                         type: BINARY_TAG,
-                        value: new Uint8Array(headers.buffer, headers.byteOffset + position, binaryLength),
+                        value: bytes(binaryLength),
                     };
                     position += binaryLength;
                     break;
@@ -21316,19 +21340,19 @@ class HeaderMarshaller {
                     position += 2;
                     out[name] = {
                         type: STRING_TAG,
-                        value: this.toUtf8(new Uint8Array(headers.buffer, headers.byteOffset + position, stringLength)),
+                        value: this.toUtf8(bytes(stringLength)),
                     };
                     position += stringLength;
                     break;
                 case 8:
                     out[name] = {
                         type: TIMESTAMP_TAG,
-                        value: new Date(new Int64(new Uint8Array(headers.buffer, headers.byteOffset + position, 8)).valueOf()),
+                        value: new Date(new Int64(bytes(8)).valueOf()),
                     };
                     position += 8;
                     break;
                 case 9:
-                    const uuidBytes = new Uint8Array(headers.buffer, headers.byteOffset + position, 16);
+                    const uuidBytes = bytes(16);
                     position += 16;
                     out[name] = {
                         type: UUID_TAG,
@@ -22109,19 +22133,19 @@ __webpack_unused_export__ = eventStreamSerdeProvider$1;
 
 /***/ },
 
-/***/ 3795
+/***/ 2062
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { Uint8ArrayBlobAdapter, writeKey, sdkStreamMixin, splitEvery, splitHeader, NumericValue, toUtf8, fromBase64, LazyJsonString, _parseEpochTimestamp, _parseRfc7231DateTime, _parseRfc3339DateTimeWithOffset, fromUtf8, generateIdempotencyToken, toBase64, dateToUtcString, quoteHeader, parseEpochTimestamp, parseRfc7231DateTime, parseRfc3339DateTimeWithOffset } = __nccwpck_require__(2923);
-const { HttpRequest, HttpResponse, hasOwn, isValidHostname, getSmithyContext } = __nccwpck_require__(9551);
-const { parseQueryString, parseUrl } = __nccwpck_require__(9551);
+const { Uint8ArrayBlobAdapter, writeKey, sdkStreamMixin, splitEvery, splitHeader, NumericValue, toUtf8, fromBase64, LazyJsonString, _parseEpochTimestamp, _parseRfc7231DateTime, _parseRfc3339DateTimeWithOffset, fromUtf8, generateIdempotencyToken, toBase64, dateToUtcString, quoteHeader, parseEpochTimestamp, parseRfc7231DateTime, parseRfc3339DateTimeWithOffset } = __nccwpck_require__(4446);
+const { HttpRequest, HttpResponse, hasOwn, isValidHostname, getSmithyContext } = __nccwpck_require__(5654);
+const { parseQueryString, parseUrl } = __nccwpck_require__(5654);
 exports.HttpRequest = HttpRequest;
 exports.HttpResponse = HttpResponse;
 __webpack_unused_export__ = isValidHostname;
 __webpack_unused_export__ = parseQueryString;
 exports.parseUrl = parseUrl;
-const { NormalizedSchema, translateTraits, TypeRegistry, deref } = __nccwpck_require__(5905);
+const { NormalizedSchema, translateTraits, TypeRegistry, deref } = __nccwpck_require__(3562);
 const { FieldPosition } = __nccwpck_require__(2103);
 
 const collectBody = async (streamBody = new Uint8Array(), context) => {
@@ -22525,7 +22549,7 @@ class HttpProtocol extends SerdeContext {
         });
     }
     async loadEventStreamCapability() {
-        const { EventStreamSerde, eventStreamSerdeProvider } = __nccwpck_require__(8094);
+        const { EventStreamSerde, eventStreamSerdeProvider } = __nccwpck_require__(3235);
         const marshaller = this.resolveEventStreamMarshaller(eventStreamSerdeProvider);
         return new EventStreamSerde({
             marshaller,
@@ -25220,16 +25244,16 @@ __webpack_unused_export__ = resolvedPath;
 
 /***/ },
 
-/***/ 28
+/***/ 9785
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
 const { Readable } = __nccwpck_require__(7075);
-const { NoOpLogger, normalizeProvider } = __nccwpck_require__(6893);
-const { HttpResponse, HttpRequest } = __nccwpck_require__(3795);
-const { parseRfc7231DateTime, v4 } = __nccwpck_require__(2923);
+const { NoOpLogger, normalizeProvider } = __nccwpck_require__(4466);
+const { HttpResponse, HttpRequest } = __nccwpck_require__(2062);
+const { parseRfc7231DateTime, v4 } = __nccwpck_require__(4446);
 const { SMITHY_CONTEXT_KEY } = __nccwpck_require__(2103);
-const { hasOwn } = __nccwpck_require__(9551);
+const { hasOwn } = __nccwpck_require__(5654);
 
 const isStreamingPayload = (request) => request?.body instanceof Readable ||
     (typeof ReadableStream !== "undefined" && request?.body instanceof ReadableStream);
@@ -26128,11 +26152,11 @@ __webpack_unused_export__ = retryMiddlewareOptions;
 
 /***/ },
 
-/***/ 5905
+/***/ 3562
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { getSmithyContext, HttpResponse, toEndpointV1 } = __nccwpck_require__(9551);
+const { getSmithyContext, HttpResponse, toEndpointV1 } = __nccwpck_require__(5654);
 
 const deref = (schemaRef) => {
     if (typeof schemaRef === "function") {
@@ -26845,15 +26869,15 @@ exports.translateTraits = translateTraits;
 
 /***/ },
 
-/***/ 2923
+/***/ 4446
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
 const { createHmac, createHash, getRandomValues } = __nccwpck_require__(7598);
-const { hasOwn, HttpResponse } = __nccwpck_require__(9551);
+const { hasOwn, HttpResponse } = __nccwpck_require__(5654);
 exports.hasOwn = hasOwn;
 const { ReadStream, lstatSync, fstatSync } = __nccwpck_require__(3024);
-const { toEndpointV1 } = __nccwpck_require__(2352);
+const { toEndpointV1 } = __nccwpck_require__(1637);
 const { Readable, Writable, PassThrough } = __nccwpck_require__(7075);
 
 const isArrayBuffer = (arg) => (typeof ArrayBuffer === "function" && arg instanceof ArrayBuffer) ||
@@ -28648,7 +28672,7 @@ exports.writeKey = writeKey;
 
 /***/ },
 
-/***/ 9551
+/***/ 5654
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 const { SMITHY_CONTEXT_KEY } = __nccwpck_require__(2103);
@@ -28853,9 +28877,9 @@ exports.toEndpointV1 = toEndpointV1;
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { ProviderError, CredentialsProviderError, loadConfig } = __nccwpck_require__(1952);
+const { ProviderError, CredentialsProviderError, loadConfig } = __nccwpck_require__(7419);
 const node_http = __nccwpck_require__(7067);
-const { parseUrl } = __nccwpck_require__(3795);
+const { parseUrl } = __nccwpck_require__(2062);
 
 const isImdsCredentials = (arg) => Boolean(arg) &&
     typeof arg === "object" &&
@@ -29236,10 +29260,10 @@ __webpack_unused_export__ = providerConfigFromInit;
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { hasOwn } = __nccwpck_require__(2923);
-const { streamCollector } = __nccwpck_require__(2923);
+const { hasOwn } = __nccwpck_require__(4446);
+const { streamCollector } = __nccwpck_require__(4446);
 exports.streamCollector = streamCollector;
-const { buildQueryString, HttpResponse } = __nccwpck_require__(3795);
+const { buildQueryString, HttpResponse } = __nccwpck_require__(2062);
 const node_https = __nccwpck_require__(4708);
 const { Readable } = __nccwpck_require__(7075);
 const http2 = __nccwpck_require__(2467);
@@ -30158,9 +30182,9 @@ exports.NodeHttpHandler = NodeHttpHandler;
 (__unused_webpack_module, exports, __nccwpck_require__) {
 
 var __webpack_unused_export__;
-const { hasOwn, fromUtf8, fromHex, toHex, writeKey, toUint8Array, isArrayBuffer } = __nccwpck_require__(2923);
-const { normalizeProvider } = __nccwpck_require__(6893);
-const { escapeUri, HttpRequest } = __nccwpck_require__(3795);
+const { hasOwn, fromUtf8, fromHex, toHex, writeKey, toUint8Array, isArrayBuffer } = __nccwpck_require__(4446);
+const { normalizeProvider } = __nccwpck_require__(4466);
+const { escapeUri, HttpRequest } = __nccwpck_require__(2062);
 
 class HeaderFormatter {
     format(headers) {
@@ -62609,8 +62633,8 @@ function getIDToken(aud) {
  */
 
 //# sourceMappingURL=core.js.map
-// EXTERNAL MODULE: ./node_modules/.pnpm/@aws-sdk+client-cloudformation@3.1191.0/node_modules/@aws-sdk/client-cloudformation/dist-cjs/index.js
-var dist_cjs = __nccwpck_require__(2902);
+// EXTERNAL MODULE: ./node_modules/.pnpm/@aws-sdk+client-cloudformation@3.1192.0/node_modules/@aws-sdk/client-cloudformation/dist-cjs/index.js
+var dist_cjs = __nccwpck_require__(2722);
 ;// ./dist/main.js
 
 
