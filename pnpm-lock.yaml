@@ -192,8 +192,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1
       '@aws-sdk/client-cloudformation':
-        specifier: ^3.1193.0
-        version: 3.1193.0
+        specifier: ^3.1194.0
+        version: 3.1194.0
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -275,8 +275,8 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-sdk/client-cloudformation@3.1193.0':
-    resolution: {integrity: sha512-mM6vsXtJpqvh04l3yvJyX3Fci4j3T5cCIhw2lWvX3ukM/d+yN1G1PUkm+i6LVUgsJJ6mlAMDNC56U81pjZmpuA==}
+  '@aws-sdk/client-cloudformation@3.1194.0':
+    resolution: {integrity: sha512-flXZeJ04fn8tFbb4Yc+NtabGelIPCM5HD16+bmrKJtXyllXXFUanWm3iwtjx7egxTJzaJfQCgM20gEfjO0117A==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -1490,7 +1490,7 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-sdk/client-cloudformation@3.1193.0':
+  '@aws-sdk/client-cloudformation@3.1194.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
